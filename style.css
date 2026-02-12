@@ -1,0 +1,76 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+  body{
+        background-color: rgb(16, 150, 105);
+        text-align: center;
+  }
+   section{
+            text-align: center;
+         }
+
+      h2{
+          text-decoration: underline;
+      }
+    .container{
+                height: 70vh;
+           display: flex;
+            align-items: center;
+            justify-content: center;
+    }
+     .game{
+             height: 60vmin;
+             width: 60vmin;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5vmin;
+     }
+       .box{
+             height: 18vmin;
+             width: 18vmin;
+             border: none;
+             border-radius: 10%;
+             /* color: rgb(163, 34, 34); */
+             font-size: 8vmin;
+             box-shadow: 0 0 2px black;
+             background-color: rgb(255, 242, 145);
+       }
+         #reset{
+                 padding: 10px;
+                 font-size: large;
+                 color: white;
+                 background-color: black;
+                 border: none;
+                 border-radius: 10%;
+         }
+      .winmsg{
+                height: 20vmin;
+      }
+                  
+        .win{
+                 color: aliceblue;
+                 font-size: 8vmin;
+                 margin: 0px 0px 0px 10px;
+        }
+      .new{
+            padding: 10px;
+            font-size: large;
+            background-color: black;
+            color: white;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            border: none;
+             border-radius: 10%;
+      }
+        .hide{
+               display: none;
+        }
+       .forO{
+              color: brown;
+       }
+        .forX{
+               color: aqua;
+        }
